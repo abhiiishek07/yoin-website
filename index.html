@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Yoin for Mac</title>
+    <meta
+      name="description"
+      content="Yoin is a small Mac app that records your calls and writes them down. Recordings stay on your Mac."
+    />
+    <meta name="theme-color" content="#fbe3c0" />
+    <meta property="og:title" content="They talk. Yoin remembers." />
+    <meta property="og:description" content="A small Mac app that records your calls and writes them down." />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap"
+    />
+    <script>
+      {
+        let t;
+        try {
+          t = localStorage.getItem('theme');
+        } catch {}
+        document.documentElement.dataset.theme =
+          t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      }
+    </script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the page</a>
+
+    <header>
+      <a class="name" href="index.html"><img src="assets/icon.svg" alt="" width="34" height="34" />yoin</a>
+      <nav aria-label="Main">
+        <a href="features.html">Features</a>
+        <a href="compare.html">Compare</a>
+        <a href="questions.html">Questions</a>
+      </nav>
+      <div class="ends">
+        <button type="button" class="theme" id="theme" aria-label="Switch to night">
+          <svg class="moon" viewBox="0 0 12 12" aria-hidden="true">
+            <path d="M4 1h3v1h-1v1h-1v3h1v1h1v1h3v-1h1v2h-1v1h-1v1h-5v-1h-1v-1h-1v-5h1v-1h1z" /></svg
+          ><svg class="sun" viewBox="0 0 12 12" aria-hidden="true">
+            <path
+              d="M4 3h4v1h1v4h-1v1h-4v-1h-1v-4h1zM5 0h2v2h-2zM5 10h2v2h-2zM0 5h2v2h-2zM10 5h2v2h-2zM1 1h2v2h-2zM9 1h2v2h-2zM1 9h2v2h-2zM9 9h2v2h-2z"
+            />
+          </svg></button
+        ><a class="button small" href="#get">Get Yoin</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="call">
+        <h1>They talk.<br />Yoin remembers.</h1>
+        <p class="lead">
+          Yoin records your calls and writes them down, so you don’t have to take notes. Recordings stay on
+          your Mac.
+        </p>
+        <a class="button" href="#get">Get Yoin for Mac</a>
+        <p class="under">Works with Google Meet, Zoom, Slack, WhatsApp and Microsoft Teams</p>
+        <div class="stage">
+          <div class="bubble" id="bubble">
+            <p id="said">…and that button feels lost. Can it go up, next to the price?</p>
+            <button type="button" id="record">Record it</button><span id="count">Not recording</span>
+          </div>
+          <canvas
+            data-scene="hero"
+            role="img"
+            aria-label="A red telephone with a face talks on a wooden desk. Its words blow out of the window. Press Record it, and they fly to a page on the cork board instead. A cat in headphones naps beside it."
+          ></canvas>
+          <p class="unseen" id="heard" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="lost d1" data-cord="right">
+        <h2>Most of a call blows out of the window.</h2>
+        <div class="drift" aria-hidden="true">
+          <span style="animation-delay: -0s">Wait, which button?</span
+          ><span style="animation-delay: -0.7s">Was it Friday or Monday?</span
+          ><span style="animation-delay: -1.4s">Who said they’d do that?</span
+          ><span style="animation-delay: -2.1s">Which screen was that on?</span
+          ><span style="animation-delay: -2.8s">Did they mean the logo?</span
+          ><span style="animation-delay: -3.5s">What did we promise?</span
+          ><span style="animation-delay: -4.2s">Wait, which button?</span
+          ><span style="animation-delay: -4.9s">Was it Friday or Monday?</span
+          ><span style="animation-delay: -5.6s">Who said they’d do that?</span
+          ><span style="animation-delay: -6.3s">Which screen was that on?</span
+          ><span style="animation-delay: -7s">Did they mean the logo?</span
+          ><span style="animation-delay: -7.7s">What did we promise?</span
+          ><span style="animation-delay: -8.4s">Wait, which button?</span
+          ><span style="animation-delay: -9.1s">Was it Friday or Monday?</span
+          ><span style="animation-delay: -9.8s">Who said they’d do that?</span
+          ><span style="animation-delay: -10.5s">Which screen was that on?</span
+          ><span style="animation-delay: -11.2s">Did they mean the logo?</span
+          ><span style="animation-delay: -11.9s">What did we promise?</span
+          ><span style="animation-delay: -12.6s">Wait, which button?</span
+          ><span style="animation-delay: -13.3s">Was it Friday or Monday?</span
+          ><span style="animation-delay: -14s">Who said they’d do that?</span
+          ><span style="animation-delay: -14.7s">Which screen was that on?</span
+          ><span style="animation-delay: -15.4s">Did they mean the logo?</span
+          ><span style="animation-delay: -16.1s">What did we promise?</span>
+        </div>
+        <p>With Yoin, you can look it up.</p>
+      </section>
+
+      <section class="d2" data-cord>
+        <div class="wide pair">
+          <div class="tell">
+            <h2>The whole call, in words.</h2>
+            <p>
+              When the call ends, you get all of it as text. Click a sentence to hear it again, or look for a
+              word in every call you’ve recorded.
+            </p>
+            <p>
+              People can speak English, Hindi, Spanish, French or four other languages. You read it in
+              English.
+            </p>
+          </div>
+          <div class="thing">
+            <div class="frame paper" id="talk">
+              <div class="title">
+                <b>Website call with Maya</b
+                ><label for="find"
+                  >Find <input id="find" type="search" value="Friday" autocomplete="off" /></label
+                ><span id="found" aria-live="polite"></span>
+              </div>
+              <div class="bar" id="bar" aria-hidden="true">
+                <i style="height: 20%"></i><i style="height: 45%"></i><i style="height: 70%"></i
+                ><i style="height: 35%"></i><i style="height: 60%"></i><i style="height: 85%"></i
+                ><i style="height: 40%"></i><i style="height: 25%"></i><i style="height: 55%"></i
+                ><i style="height: 75%"></i><i style="height: 95%"></i><i style="height: 50%"></i
+                ><i style="height: 30%"></i><i style="height: 65%"></i><i style="height: 80%"></i
+                ><i style="height: 45%"></i><i style="height: 20%"></i><i style="height: 50%"></i
+                ><i style="height: 70%"></i><i style="height: 90%"></i><i style="height: 60%"></i
+                ><i style="height: 35%"></i><i style="height: 45%"></i><i style="height: 75%"></i
+                ><i style="height: 55%"></i><i style="height: 30%"></i><i style="height: 85%"></i
+                ><i style="height: 65%"></i><i style="height: 40%"></i><i style="height: 25%"></i
+                ><i style="height: 60%"></i><i style="height: 80%"></i><i style="height: 50%"></i
+                ><i style="height: 35%"></i><i style="height: 70%"></i><i style="height: 45%"></i>
+              </div>
+              <button type="button" class="say kept">
+                <b class="who">Maya</b
+                ><span class="t">This button feels lost. Can it go up, next to the price?</span
+                ><small>7:04</small>
+              </button>
+              <button type="button" class="say">
+                <b class="">You</b><span class="t">Yes, easy. When do you need it?</span><small>7:05</small>
+              </button>
+              <button type="button" class="say kept">
+                <b class="who">Maya</b><span class="t">We need it by Friday. Not Monday.</span
+                ><small>7:05</small>
+              </button>
+              <button type="button" class="say kept">
+                <b class="who">Maya</b><span class="t">Send the invoice to Daniel, not to me.</span
+                ><small>7:19</small>
+              </button>
+              <p class="tiny">
+                Click a sentence to hear it. Maya’s name came from the calendar invite. In group calls, you
+                add the names yourself.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="d3 flip" data-cord>
+        <div class="wide pair">
+          <div class="tell">
+            <h2>The writing up, done.</h2>
+            <p>
+              Ask for minutes, a summary or a follow-up email. Claude opens with the request ready, and only
+              sees the call you picked.
+            </p>
+            <p class="chips"><b>Writes</b><span>Minutes</span><span>Summary</span><span>Email</span></p>
+          </div>
+          <div class="thing">
+            <canvas
+              class="frame"
+              data-scene="write"
+              width="300"
+              height="150"
+              role="img"
+              aria-label="A typewriter types a page by itself while the cat watches. Finished pages hang on the wall."
+            ></canvas>
+          </div>
+        </div>
+      </section>
+
+      <section class="d4" data-cord>
+        <div class="wide pair">
+          <div class="tell">
+            <h2>Circle it, and nobody asks which button.</h2>
+            <p>
+              They say “this button”. You draw around it, right on your screen. Yoin saves the picture with
+              what they said.
+            </p>
+            <p class="chips"><b>Copies for</b><span>Claude</span><span>Jira</span><span>Slack</span></p>
+          </div>
+          <div class="thing">
+            <canvas
+              class="frame"
+              data-scene="laptop"
+              width="300"
+              height="150"
+              role="img"
+              aria-label="A laptop shows a web page. A red circle is drawn around a button, then a note with that picture slides in and gets a tick."
+            ></canvas>
+          </div>
+        </div>
+      </section>
+
+      <section class="d5 flip" data-cord>
+        <div class="wide pair">
+          <div class="tell">
+            <h2>Say it to Yoin, not to them.</h2>
+            <p>
+              Hold a shortcut and whisper what you’re really thinking. In Google Meet and Zoom, your mic goes
+              quiet first. In other apps, you type it. Either way, it’s kept as a private note.
+            </p>
+          </div>
+          <div class="thing">
+            <canvas
+              class="frame"
+              data-scene="whisper"
+              width="300"
+              height="150"
+              role="img"
+              aria-label="A knitted cosy drops over the talking telephone and it goes quiet. A note writes itself on the wall while the cat listens."
+            ></canvas>
+          </div>
+        </div>
+      </section>
+
+      <section class="facts d6" data-cord>
+        <div class="wide three">
+          <div>
+            <h3>Small and ready</h3>
+            <p>A 7 MB download. English works right away, with nothing else to set up.</p>
+          </div>
+          <div>
+            <h3>Stays home</h3>
+            <p>Recordings live on your Mac and are never uploaded.</p>
+          </div>
+          <div>
+            <h3>Nobody extra on the call</h3>
+            <p>No bot joins. Just tell people you’re recording.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="d7" data-cord>
+        <div class="wide">
+          <div class="middle">
+            <h2>Yoin, or one of the others?</h2>
+            <p>
+              They’re good at telling you what a meeting was about. Yoin also keeps what they said, and what
+              they were pointing at.
+            </p>
+          </div>
+          <div class="frame paper tablebox">
+            <table class="vs">
+              <thead>
+                <tr>
+                  <td></td>
+                  <th scope="col">Yoin</th>
+                  <th scope="col">Talat</th>
+                  <th scope="col">Granola</th>
+                  <th scope="col">Fathom</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Turned into text on your own computer</th>
+                  <td data-l="Yoin"><b class="yes">Yes</b></td>
+                  <td data-l="Talat"><b class="yes">Yes</b></td>
+                  <td data-l="Granola">No, in the cloud</td>
+                  <td data-l="Fathom"><span class="na">Not listed</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Works without a bot in the call</th>
+                  <td data-l="Yoin"><b class="yes">Yes</b></td>
+                  <td data-l="Talat"><b class="yes">Yes</b></td>
+                  <td data-l="Granola"><b class="yes">Yes</b></td>
+                  <td data-l="Fathom">On a Mac, in beta</td>
+                </tr>
+                <tr>
+                  <th scope="row">Hear the call again from a sentence</th>
+                  <td data-l="Yoin"><b class="yes">Yes</b></td>
+                  <td data-l="Talat"><b class="yes">Yes</b></td>
+                  <td data-l="Granola">No, sound isn’t kept</td>
+                  <td data-l="Fathom">From a summary point</td>
+                </tr>
+                <tr>
+                  <th scope="row">Screenshots saved with the call</th>
+                  <td data-l="Yoin"><b class="yes">Yes</b></td>
+                  <td data-l="Talat"><b class="yes">Yes</b></td>
+                  <td data-l="Granola"><span class="na">Not listed</span></td>
+                  <td data-l="Fathom"><span class="na">Not listed</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Draw on the screen while they talk</th>
+                  <td data-l="Yoin"><b class="yes">Yes</b></td>
+                  <td data-l="Talat"><span class="na">Not listed</span></td>
+                  <td data-l="Granola"><span class="na">Not listed</span></td>
+                  <td data-l="Fathom"><span class="na">Not listed</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Speak a private note while the call is muted</th>
+                  <td data-l="Yoin"><b class="yes">Yes</b></td>
+                  <td data-l="Talat"><span class="na">Not listed</span></td>
+                  <td data-l="Granola"><span class="na">Not listed</span></td>
+                  <td data-l="Fathom">Typed notes</td>
+                </tr>
+                <tr>
+                  <th scope="row">Summary ready by itself</th>
+                  <td data-l="Yoin">No, you ask AI</td>
+                  <td data-l="Talat"><b class="yes">Yes</b></td>
+                  <td data-l="Granola"><b class="yes">Yes</b></td>
+                  <td data-l="Fathom"><b class="yes">Yes</b></td>
+                </tr>
+                <tr>
+                  <th scope="row">iPhone app</th>
+                  <td data-l="Yoin">No</td>
+                  <td data-l="Talat"><b class="yes">Yes</b></td>
+                  <td data-l="Granola"><b class="yes">Yes</b></td>
+                  <td data-l="Fathom"><b class="yes">Yes</b></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="below">
+            <p class="fine">
+              From their own websites on 30 December 2026. We haven’t tested their apps. “Not listed” means we
+              didn’t find it there: <a href="https://talat.app/capabilities">Talat</a>,
+              <a href="https://www.granola.ai/security">Granola</a>,
+              <a href="https://www.fathom.ai/features/bot-free-capture">Fathom</a>.
+            </p>
+            <a class="button yellow" href="compare.html">The full comparison</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="d8" data-cord="end">
+        <div class="wide faq">
+          <div>
+            <h2>Good to know</h2>
+            <p>
+              <a href="features.html">See all 30 features</a><br /><a href="questions.html"
+                >Read every question</a
+              >
+            </p>
+          </div>
+          <div>
+            <details open>
+              <summary>Where do my recordings go?</summary>
+              <p>
+                They stay on your Mac. If you use Ask AI, only that call’s text, pictures and notes go to the
+                AI you choose.
+              </p>
+            </details>
+            <details open>
+              <summary>Do I have to press anything during the call?</summary>
+              <p>
+                Only Record. The whole call is written down. Keeping a moment just makes it easier to find
+                later.
+              </p>
+            </details>
+            <details>
+              <summary>Does it know who’s speaking?</summary>
+              <p>
+                It tells you apart from everyone else. With one other person and your calendar connected, it
+                fills in their name. In group calls, you type the names.
+              </p>
+            </details>
+            <details>
+              <summary>Will people know I’m using it?</summary>
+              <p>Nothing joins the call, so please tell them you’re recording. In many places you have to.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="end" id="get">
+        <h2>The call’s over. You’ve still got it.</h2>
+        <a class="button yellow download">Download for Mac</a>
+        <p>Free while friends are trying it. Needs macOS 26 and an Apple chip (M1 or newer).</p>
+        <canvas
+          data-scene="night"
+          role="img"
+          aria-label="Night. The telephone is asleep on the desk, the town’s lights are on outside the window, and the cat still has its headphones on."
+        ></canvas>
+      </section>
+      <svg id="cord" aria-hidden="true">
+        <path />
+        <path />
+        <path />
+      </svg>
+    </main>
+    <footer>
+      <span>yoin <span lang="ja">余韻</span>, the sound that stays after a bell has stopped</span
+      ><a href="#main">Back to the top</a>
+    </footer>
+
+    <script src="scenes.js"></script>
+    <script src="site.js"></script>
+    <script src="try.js"></script>
+  </body>
+</html>

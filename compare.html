@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Yoin compared</title>
+    <meta
+      name="description"
+      content="Yoin next to Talat, Granola and Fathom, from what their own websites say."
+    />
+    <meta name="theme-color" content="#fbe3c0" />
+    <meta property="og:title" content="They talk. Yoin remembers." />
+    <meta property="og:description" content="A small Mac app that records your calls and writes them down." />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap"
+    />
+    <script>
+      {
+        let t;
+        try {
+          t = localStorage.getItem('theme');
+        } catch {}
+        document.documentElement.dataset.theme =
+          t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      }
+    </script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the page</a>
+
+    <header>
+      <a class="name" href="index.html"><img src="assets/icon.svg" alt="" width="34" height="34" />yoin</a>
+      <nav aria-label="Main">
+        <a href="features.html">Features</a>
+        <a href="compare.html" aria-current="page">Compare</a>
+        <a href="questions.html">Questions</a>
+      </nav>
+      <div class="ends">
+        <button type="button" class="theme" id="theme" aria-label="Switch to night">
+          <svg class="moon" viewBox="0 0 12 12" aria-hidden="true">
+            <path d="M4 1h3v1h-1v1h-1v3h1v1h1v1h3v-1h1v2h-1v1h-1v1h-5v-1h-1v-1h-1v-5h1v-1h1z" /></svg
+          ><svg class="sun" viewBox="0 0 12 12" aria-hidden="true">
+            <path
+              d="M4 3h4v1h1v4h-1v1h-4v-1h-1v-4h1zM5 0h2v2h-2zM5 10h2v2h-2zM0 5h2v2h-2zM10 5h2v2h-2zM1 1h2v2h-2zM9 1h2v2h-2zM1 9h2v2h-2zM9 9h2v2h-2z"
+            />
+          </svg></button
+        ><a class="button small" href="#get">Get Yoin</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="pagehead">
+        <h1>Which one fits your calls?</h1>
+        <p class="lead">Four apps that take notes on calls. Each is better at something.</p>
+      </section>
+
+      <section class="d3">
+        <div class="wide">
+          <div class="frame paper tablebox">
+            <table class="vs">
+              <thead>
+                <tr>
+                  <td></td>
+                  <th scope="col">Yoin</th>
+                  <th scope="col">Talat</th>
+                  <th scope="col">Granola</th>
+                  <th scope="col">Fathom</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Turned into text on your own computer</th>
+                  <td data-l="Yoin"><b class="yes">Yes</b></td>
+                  <td data-l="Talat"><b class="yes">Yes</b></td>
+                  <td data-l="Granola">No, in the cloud</td>
+                  <td data-l="Fathom"><span class="na">Not listed</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Works without a bot in the call</th>
+                  <td data-l="Yoin"><b class="yes">Yes</b></td>
+                  <td data-l="Talat"><b class="yes">Yes</b></td>
+                  <td data-l="Granola"><b class="yes">Yes</b></td>
+                  <td data-l="Fathom">On a Mac, in beta</td>
+                </tr>
+                <tr>
+                  <th scope="row">Hear the call again from a sentence</th>
+                  <td data-l="Yoin"><b class="yes">Yes</b></td>
+                  <td data-l="Talat"><b class="yes">Yes</b></td>
+                  <td data-l="Granola">No, sound isn’t kept</td>
+                  <td data-l="Fathom">From a summary point</td>
+                </tr>
+                <tr>
+                  <th scope="row">Screenshots saved with the call</th>
+                  <td data-l="Yoin"><b class="yes">Yes</b></td>
+                  <td data-l="Talat"><b class="yes">Yes</b></td>
+                  <td data-l="Granola"><span class="na">Not listed</span></td>
+                  <td data-l="Fathom"><span class="na">Not listed</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Draw on the screen while they talk</th>
+                  <td data-l="Yoin"><b class="yes">Yes</b></td>
+                  <td data-l="Talat"><span class="na">Not listed</span></td>
+                  <td data-l="Granola"><span class="na">Not listed</span></td>
+                  <td data-l="Fathom"><span class="na">Not listed</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Speak a private note while the call is muted</th>
+                  <td data-l="Yoin"><b class="yes">Yes</b></td>
+                  <td data-l="Talat"><span class="na">Not listed</span></td>
+                  <td data-l="Granola"><span class="na">Not listed</span></td>
+                  <td data-l="Fathom">Typed notes</td>
+                </tr>
+                <tr>
+                  <th scope="row">Summary ready by itself</th>
+                  <td data-l="Yoin">No, you ask AI</td>
+                  <td data-l="Talat"><b class="yes">Yes</b></td>
+                  <td data-l="Granola"><b class="yes">Yes</b></td>
+                  <td data-l="Fathom"><b class="yes">Yes</b></td>
+                </tr>
+                <tr>
+                  <th scope="row">iPhone app</th>
+                  <td data-l="Yoin">No</td>
+                  <td data-l="Talat"><b class="yes">Yes</b></td>
+                  <td data-l="Granola"><b class="yes">Yes</b></td>
+                  <td data-l="Fathom"><b class="yes">Yes</b></td>
+                </tr>
+                <tr>
+                  <th scope="row">Save a moment during the call</th>
+                  <td data-l="Yoin"><b class="yes">Yes</b></td>
+                  <td data-l="Talat"><b class="yes">Yes</b></td>
+                  <td data-l="Granola"><span class="na">Not listed</span></td>
+                  <td data-l="Fathom"><span class="na">Not listed</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Screen video</th>
+                  <td data-l="Yoin">Yes, one window</td>
+                  <td data-l="Talat"><span class="na">Not listed</span></td>
+                  <td data-l="Granola"><span class="na">Not listed</span></td>
+                  <td data-l="Fathom"><b class="yes">Yes</b></td>
+                </tr>
+                <tr>
+                  <th scope="row">Tells speakers apart</th>
+                  <td data-l="Yoin">You and Them. You type names.</td>
+                  <td data-l="Talat">Yes, and can add names</td>
+                  <td data-l="Granola">Speaker tags</td>
+                  <td data-l="Fathom">Yes</td>
+                </tr>
+                <tr>
+                  <th scope="row">Windows</th>
+                  <td data-l="Yoin">No</td>
+                  <td data-l="Talat"><b class="yes">Yes</b></td>
+                  <td data-l="Granola"><b class="yes">Yes</b></td>
+                  <td data-l="Fathom">Coming for calls without a bot</td>
+                </tr>
+                <tr>
+                  <th scope="row">Price</th>
+                  <td data-l="Yoin">Free while friends try it</td>
+                  <td data-l="Talat">$89 a year or $189 once</td>
+                  <td data-l="Granola">Free, or from $14 a month</td>
+                  <td data-l="Fathom">Free, or $20 a month</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="below">
+            <p class="fine">
+              From their own websites on 30 December 2026. We haven’t tested their apps. “Not listed” means we
+              didn’t find it there: <a href="https://talat.app/capabilities">Talat</a>,
+              <a href="https://www.granola.ai/security">Granola</a>,
+              <a href="https://www.fathom.ai/features/bot-free-capture">Fathom</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="d5 pick">
+        <div class="wide">
+          <h2>Pick the one you need.</h2>
+          <dl>
+            <div>
+              <dt>Pick Yoin</dt>
+              <dd>
+                if people say “move this up” on your calls and you need to know what “this” was. You work on
+                one Mac, and you want the recordings to stay on it.
+              </dd>
+            </div>
+            <div>
+              <dt>Pick Talat</dt>
+              <dd>
+                if you want notes made on your own computer, with a summary after every call and an iPhone
+                app. You can also use it on Windows.
+              </dd>
+            </div>
+            <div>
+              <dt>Pick Granola</dt>
+              <dd>
+                if you like typing rough notes and having them tidied up, on any device, and don’t need the
+                sound afterwards.
+              </dd>
+            </div>
+            <div>
+              <dt>Pick Fathom</dt>
+              <dd>if you want video of the whole meeting, with summaries and clips to share with a team.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <section class="end" id="get">
+      <h2>The call’s over. You’ve still got it.</h2>
+      <a class="button yellow download">Download for Mac</a>
+      <p>Free while friends are trying it. Needs macOS 26 and an Apple chip (M1 or newer).</p>
+      <canvas
+        data-scene="night"
+        role="img"
+        aria-label="Night. The telephone is asleep on the desk, the town’s lights are on, and the cat still has its headphones on."
+      ></canvas>
+    </section>
+    <footer>
+      <span>yoin <span lang="ja">余韻</span>, the sound that stays after a bell has stopped</span
+      ><a href="#main">Back to the top</a>
+    </footer>
+
+    <script src="scenes.js"></script>
+    <script src="site.js"></script>
+  </body>
+</html>

@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Yoin features</title>
+    <meta
+      name="description"
+      content="Everything Yoin does before, during and after a call, and on your Mac."
+    />
+    <meta name="theme-color" content="#fbe3c0" />
+    <meta property="og:title" content="They talk. Yoin remembers." />
+    <meta property="og:description" content="A small Mac app that records your calls and writes them down." />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap"
+    />
+    <script>
+      {
+        let t;
+        try {
+          t = localStorage.getItem('theme');
+        } catch {}
+        document.documentElement.dataset.theme =
+          t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      }
+    </script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the page</a>
+
+    <header>
+      <a class="name" href="index.html"><img src="assets/icon.svg" alt="" width="34" height="34" />yoin</a>
+      <nav aria-label="Main">
+        <a href="features.html" aria-current="page">Features</a>
+        <a href="compare.html">Compare</a>
+        <a href="questions.html">Questions</a>
+      </nav>
+      <div class="ends">
+        <button type="button" class="theme" id="theme" aria-label="Switch to night">
+          <svg class="moon" viewBox="0 0 12 12" aria-hidden="true">
+            <path d="M4 1h3v1h-1v1h-1v3h1v1h1v1h3v-1h1v2h-1v1h-1v1h-5v-1h-1v-1h-1v-5h1v-1h1z" /></svg
+          ><svg class="sun" viewBox="0 0 12 12" aria-hidden="true">
+            <path
+              d="M4 3h4v1h1v4h-1v1h-4v-1h-1v-4h1zM5 0h2v2h-2zM5 10h2v2h-2zM0 5h2v2h-2zM10 5h2v2h-2zM1 1h2v2h-2zM9 1h2v2h-2zM1 9h2v2h-2zM9 9h2v2h-2z"
+            />
+          </svg></button
+        ><a class="button small" href="#get">Get Yoin</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="pagehead">
+        <h1>Everything Yoin does</h1>
+        <p class="lead">Thirty things, in the order you’d meet them.</p>
+      </section>
+
+      <section class="d2 chapter" id="before">
+        <div class="wide">
+          <div class="intro">
+            <div>
+              <h2>Before the call</h2>
+              <p>Yoin sits in your menu bar and shows up when there’s a call.</p>
+            </div>
+            <div class="pics">
+              <img
+                class="frame noon crop"
+                src="assets/app-before.png"
+                width="364"
+                height="560"
+                loading="lazy"
+                alt="Yoin’s menu bar panel before a call: the next call with a Join button, and Record the call."
+              /><img
+                class="frame dusk crop"
+                src="assets/app-before-dark.png"
+                width="364"
+                height="560"
+                loading="lazy"
+                alt="Yoin’s menu bar panel before a call: the next call with a Join button, and Record the call."
+              />
+            </div>
+          </div>
+          <dl>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M1 2h14v13h-14z" />
+                <path fill="#fffaf0" d="M2 3h12v11h-12z" />
+                <path fill="#c4472b" d="M2 3h12v3h-12z" />
+                <path fill="#2b1610" d="M4 1h2v3h-2z" />
+                <path fill="#2b1610" d="M10 1h2v3h-2z" />
+                <path fill="#c9b8a0" d="M4 8h2v2h-2z" />
+                <path fill="#c9b8a0" d="M7 8h2v2h-2z" />
+                <path fill="#c9b8a0" d="M4 11h2v2h-2z" />
+                <path fill="#c4472b" d="M9 10h4v3h-4z" />
+              </svg>
+              <dt>Your next call</dt>
+              <dd>Connect the Mac’s calendar to see what’s next and join in one click.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M0 4h16v8h-16z" />
+                <path fill="#2b1610" d="M1 3h14v10h-14z" />
+                <path fill="#7a5a44" d="M1 4h14v8h-14z" />
+                <path fill="#c4472b" d="M3 6h4v4h-4z" />
+                <path fill="#e2694a" d="M3 6h2v2h-2z" />
+                <path fill="#fff3dc" d="M9 7h5v2h-5z" />
+              </svg>
+              <dt>One click to record</dt>
+              <dd>A small pill appears when a call starts.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M0 3h11v10h-11z" />
+                <path fill="#4c78b0" d="M1 4h9v8h-9z" />
+                <path fill="#a9e0d5" d="M2 5h3v2h-3z" />
+                <path fill="#2b1610" d="M11 5h5v7h-5z" />
+                <path fill="#ee9a3f" d="M12 6h3v5h-3z" />
+                <path fill="#2b1610" d="M11 7h2v3h-2z" />
+              </svg>
+              <dt>Sound only, or the screen too</dt>
+              <dd>Pick one, and change it during the call.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M1 2h14v10h-14z" />
+                <path fill="#fffaf0" d="M2 3h12v8h-12z" />
+                <path fill="#2b1610" d="M3 12h4v3h-4z" />
+                <path fill="#fffaf0" d="M4 11h2v2h-2z" />
+                <path fill="#c4472b" d="M4 5h8v1h-8z" />
+                <path fill="#c4472b" d="M4 8h5v1h-5z" />
+              </svg>
+              <dt>A message for everyone</dt>
+              <dd>Ready to paste, so people know you’re recording.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M3 1h10v14h-10z" />
+                <path fill="#2b1610" d="M1 3h14v10h-14z" />
+                <path fill="#2b1610" d="M2 2h12v12h-12z" />
+                <path fill="#4c78b0" d="M3 2h10v12h-10z" />
+                <path fill="#4c78b0" d="M2 4h12v8h-12z" />
+                <path fill="#58a89c" d="M4 3h4v4h-4z" />
+                <path fill="#58a89c" d="M9 6h4v5h-4z" />
+                <path fill="#58a89c" d="M5 10h3v3h-3z" />
+                <path fill="#a9e0d5" d="M4 3h2v1h-2z" />
+              </svg>
+              <dt>Eight languages</dt>
+              <dd>
+                English, Hindi, Gujarati, Bengali, Spanish, French, German and Portuguese, written down in
+                English. Add only the ones you need.
+              </dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M1 4h14v9h-14z" />
+                <path fill="#ee9a3f" d="M2 5h12v7h-12z" />
+                <path fill="#fff3dc" d="M3 7h10v3h-10z" />
+                <path fill="#2b1610" d="M4 8h2v1h-2z" />
+                <path fill="#2b1610" d="M7 8h4v1h-4z" />
+                <path fill="#2b1610" d="M7 2h2v3h-2z" />
+              </svg>
+              <dt>Names and project words</dt>
+              <dd>Type them once, so Yoin knows how to spell them.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="d3 chapter" id="during">
+        <div class="wide">
+          <div class="intro">
+            <div>
+              <h2>During the call</h2>
+              <p>One key each. You keep talking.</p>
+            </div>
+            <div class="pics">
+              <img
+                class="frame noon"
+                src="assets/app-live.png"
+                width="440"
+                height="190"
+                loading="lazy"
+                alt="The live text window, with the last few sentences of a call."
+              /><img
+                class="frame dusk"
+                src="assets/app-live-dark.png"
+                width="440"
+                height="190"
+                loading="lazy"
+                alt="The live text window, with the last few sentences of a call."
+              /><img
+                class="frame noon crop"
+                src="assets/app-during.png"
+                width="364"
+                height="595"
+                loading="lazy"
+                alt="Yoin’s panel while recording, with Start a bookmark and Stop recording."
+              /><img
+                class="frame dusk crop"
+                src="assets/app-during-dark.png"
+                width="364"
+                height="595"
+                loading="lazy"
+                alt="Yoin’s panel while recording, with Start a bookmark and Stop recording."
+              />
+            </div>
+          </div>
+          <dl>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M0 2h16v10h-16z" />
+                <path fill="#fffaf0" d="M1 3h14v8h-14z" />
+                <path fill="#2b1610" d="M3 12h3v2h-3z" />
+                <path fill="#c4472b" d="M3 5h7v1h-7z" />
+                <path fill="#2b1610" d="M3 7h9v1h-9z" />
+                <path fill="#c9b8a0" d="M3 9h5v1h-5z" />
+              </svg>
+              <dt>Live text</dt>
+              <dd>What they say, a few seconds behind, in a see-through window.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M3 1h10v14h-10z" />
+                <path fill="#c4472b" d="M4 2h8v12h-8z" />
+                <path fill="#e2694a" d="M4 2h2v10h-2z" />
+                <path fill="#2b1610" d="M6 12h4v3h-4z" />
+                <path fill="#fffaf0" d="M7 13h2v2h-2z" />
+              </svg>
+              <dt>
+                Bookmark <span class="keys"><kbd>⌃</kbd><kbd>⌥</kbd><kbd>B</kbd></span>
+              </dt>
+              <dd>Keeps their words, the sound and a screenshot.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M3 1h10v14h-10z" />
+                <path fill="#2b1610" d="M1 3h14v10h-14z" />
+                <path fill="#2b1610" d="M2 2h12v12h-12z" />
+                <path fill="#fffaf0" d="M3 3h10v10h-10z" />
+                <path fill="#fffaf0" d="M2 5h12v6h-12z" />
+                <path fill="#c4472b" d="M7 4h2v5h-2z" />
+                <path fill="#c4472b" d="M4 8h4v2h-4z" />
+                <path fill="#c9b8a0" d="M12 7h1v2h-1z" />
+                <path fill="#c9b8a0" d="M7 12h2v1h-2z" />
+              </svg>
+              <dt>The 30 seconds before</dt>
+              <dd>Kept too, when the whole call is being recorded.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M0 5h16v6h-16z" />
+                <path fill="#c9b8a0" d="M1 6h14v4h-14z" />
+                <path fill="#c4472b" d="M5 6h5v4h-5z" />
+                <path fill="#2b1610" d="M4 2h1v12h-1z" />
+                <path fill="#2b1610" d="M10 2h1v12h-1z" />
+                <path fill="#e2694a" d="M5 6h5v1h-5z" />
+              </svg>
+              <dt>Bookmark just a part</dt>
+              <dd>No need to record the whole call.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M1 4h14v10h-14z" />
+                <path fill="#7a5a44" d="M2 5h12v8h-12z" />
+                <path fill="#2b1610" d="M5 2h6v3h-6z" />
+                <path fill="#ffd267" d="M6 3h4v2h-4z" />
+                <path fill="#2b1610" d="M5 6h6v6h-6z" />
+                <path fill="#a9e0d5" d="M6 7h4v4h-4z" />
+                <path fill="#fffaf0" d="M6 7h2v2h-2z" />
+              </svg>
+              <dt>
+                Screenshot <span class="keys"><kbd>⌃</kbd><kbd>⌥</kbd><kbd>S</kbd></span>
+              </dt>
+              <dd>Keeps what’s on the screen.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M10 1h5v5h-5z" />
+                <path fill="#c4472b" d="M11 2h3v3h-3z" />
+                <path fill="#2b1610" d="M8 4h5v5h-5z" />
+                <path fill="#ffd267" d="M9 5h3v3h-3z" />
+                <path fill="#2b1610" d="M5 7h5v5h-5z" />
+                <path fill="#ffd267" d="M6 8h3v3h-3z" />
+                <path fill="#2b1610" d="M3 10h4v4h-4z" />
+                <path fill="#ecd2a6" d="M4 11h2v2h-2z" />
+                <path fill="#c4472b" d="M1 14h9v1h-9z" />
+              </svg>
+              <dt>Draw</dt>
+              <dd>Circle things on the screen while they talk.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M0 2h16v12h-16z" />
+                <path fill="#fffaf0" d="M1 5h14v8h-14z" />
+                <path fill="#c4472b" d="M1 3h14v2h-14z" />
+                <path fill="#2b1610" d="M6 6h5v6h-5z" />
+                <path fill="#c4472b" d="M7 7h3v4h-3z" />
+                <path fill="#e2694a" d="M7 7h1v2h-1z" />
+              </svg>
+              <dt>Record the screen</dt>
+              <dd>One window, never the whole screen. For a bookmark or the whole call.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M0 1h10v8h-10z" />
+                <path fill="#fffaf0" d="M1 3h8v5h-8z" />
+                <path fill="#c4472b" d="M1 2h8v1h-8z" />
+                <path fill="#2b1610" d="M6 7h10v8h-10z" />
+                <path fill="#a9e0d5" d="M7 9h8v5h-8z" />
+                <path fill="#58a89c" d="M7 8h8v1h-8z" />
+                <path fill="#2b1610" d="M11 3h3v1h-3z" />
+                <path fill="#2b1610" d="M13 3h1v3h-1z" />
+              </svg>
+              <dt>Switch windows</dt>
+              <dd>Go to another app and the video moves there in one click.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M4 6h8v9h-8z" />
+                <path fill="#2b1610" d="M2 8h12v7h-12z" />
+                <path fill="#58a89c" d="M3 8h10v6h-10z" />
+                <path fill="#a9e0d5" d="M3 8h10v2h-10z" />
+                <path fill="#c4472b" d="M3 11h10v1h-10z" />
+                <path fill="#2b1610" d="M6 3h4v4h-4z" />
+                <path fill="#fff3dc" d="M7 4h2v3h-2z" />
+              </svg>
+              <dt>
+                Private note <span class="keys"><kbd>⌃</kbd><kbd>⌥</kbd><kbd>N</kbd></span>
+              </dt>
+              <dd>Say it to Yoin while the call is muted.</dd>
+            </div>
+          </dl>
+          <div class="demo">
+            <div class="call frame">
+              <div class="pill">
+                <i></i><span>Bookmarking</span>
+                <button type="button" id="auto">Circle it</button>
+                <button type="button" id="clear">Clear</button>
+              </div>
+              <svg
+                id="page"
+                viewBox="0 0 800 470"
+                role="img"
+                aria-label="A lamp shop’s page on a shared screen. The Add to cart button sits far below the price."
+              >
+                <g id="shop">
+                  <path fill="#fff" d="M0 0h800v470H0z" />
+                  <path fill="#bfe3dc" d="M0 0h370v470H0z" />
+                  <path fill="#8cc6bb" d="M0 372h370v98H0z" />
+                  <ellipse cx="196" cy="404" rx="96" ry="16" fill="#5f9f95" />
+                  <path d="M134 390q46-26 92 0v12q-46 20-92 0Z" fill="#7a2c1b" />
+                  <path
+                    d="M180 384C168 300 84 250 110 172C124 128 176 108 222 122"
+                    fill="none"
+                    stroke="#7a2c1b"
+                    stroke-width="13"
+                    stroke-linecap="round"
+                  />
+                  <path d="M206 100C262 78 318 112 324 176L212 208C184 176 182 128 206 100Z" fill="#c4472b" />
+                  <path
+                    d="M206 100C240 86 274 94 296 116C262 118 226 150 212 208C184 176 182 128 206 100Z"
+                    fill="#e2694a"
+                  />
+                  <ellipse cx="268" cy="192" rx="58" ry="13" transform="rotate(-16 268 192)" fill="#ffe89a" />
+                  <g fill="#2a1a2e">
+                    <text x="412" y="50" font-size="17" font-weight="700">Lumen Lamps</text>
+                    <text x="412" y="136" font-size="44" font-weight="700">Arc lamp</text>
+                    <text x="412" y="178" font-size="25">$240</text>
+                  </g>
+                  <g font-size="16" fill="#5d5061">
+                    <text x="630" y="50">Shop</text>
+                    <text x="690" y="50">Cart (0)</text>
+                    <text x="412" y="222">Leans over your chair,</text>
+                    <text x="412" y="246">not into your eyes.</text>
+                  </g>
+                  <rect x="592" y="394" width="150" height="40" rx="6" fill="#e6e0e8" />
+                  <text x="667" y="420" font-size="16" font-weight="700" text-anchor="middle" fill="#5d5061">
+                    Add to cart
+                  </text>
+                </g>
+                <path class="ink back" />
+                <path class="ink" />
+              </svg>
+            </div>
+            <article class="frame paper slip" aria-label="What Yoin saves">
+              <svg viewBox="0 0 800 470" aria-hidden="true">
+                <use href="#shop" />
+                <path class="ink back" />
+                <path class="ink" />
+              </svg>
+              <p><b class="who">Maya</b> said</p>
+              <p class="said">This button feels lost. Can it go up, next to the price?</p>
+              <div class="copy">
+                <span>Copy for</span><button type="button">Claude</button><button type="button">Jira</button
+                ><button type="button">Slack</button>
+              </div>
+            </article>
+          </div>
+          <p class="tiny">Try it: draw on the lamp shop’s page. Maya and the shop are made up.</p>
+        </div>
+      </section>
+
+      <section class="d4 chapter" id="after">
+        <div class="wide">
+          <div class="intro">
+            <div>
+              <h2>After the call</h2>
+              <p>Find the moment, then do something with it.</p>
+            </div>
+            <div class="pics">
+              <img
+                class="frame noon big"
+                src="assets/app-conversation.png"
+                width="940"
+                height="660"
+                loading="lazy"
+                alt="A call in Yoin: each sentence, who said it, and what was bookmarked."
+              /><img
+                class="frame dusk big"
+                src="assets/app-conversation-dark.png"
+                width="940"
+                height="660"
+                loading="lazy"
+                alt="A call in Yoin: each sentence, who said it, and what was bookmarked."
+              /><img
+                class="frame noon over"
+                src="assets/app-ask.png"
+                width="330"
+                height="349"
+                loading="lazy"
+                alt="Ask AI, with Minutes, Summary and to-dos, and Follow-up email."
+              /><img
+                class="frame dusk over"
+                src="assets/app-ask-dark.png"
+                width="330"
+                height="349"
+                loading="lazy"
+                alt="Ask AI, with Minutes, Summary and to-dos, and Follow-up email."
+              />
+            </div>
+          </div>
+          <dl>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M0 1h11v7h-11z" />
+                <path fill="#fffaf0" d="M1 2h9v5h-9z" />
+                <path fill="#c4472b" d="M2 4h6v1h-6z" />
+                <path fill="#2b1610" d="M5 8h11v7h-11z" />
+                <path fill="#ffd267" d="M6 9h9v5h-9z" />
+                <path fill="#2b1610" d="M8 11h5v1h-5z" />
+              </svg>
+              <dt>The whole conversation</dt>
+              <dd>Your words and theirs, in English.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M2 1h12v14h-12z" />
+                <path fill="#c4472b" d="M3 2h10v12h-10z" />
+                <path fill="#fffaf0" d="M6 4h2v8h-2z" />
+                <path fill="#fffaf0" d="M8 5h1v6h-1z" />
+                <path fill="#fffaf0" d="M9 6h1v4h-1z" />
+                <path fill="#fffaf0" d="M10 7h1v2h-1z" />
+              </svg>
+              <dt>Play from any sentence</dt>
+              <dd>Or click anywhere on the call’s sound bar.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M4 1h8v7h-8z" />
+                <path fill="#ee9a3f" d="M5 2h6v5h-6z" />
+                <path fill="#2b1610" d="M6 4h1v1h-1z" />
+                <path fill="#2b1610" d="M9 4h1v1h-1z" />
+                <path fill="#2b1610" d="M2 8h12v7h-12z" />
+                <path fill="#58a89c" d="M3 9h10v6h-10z" />
+                <path fill="#fffaf0" d="M5 11h6v2h-6z" />
+              </svg>
+              <dt>Names</dt>
+              <dd>Click “Them” and type who it was.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M2 1h8v10h-8z" />
+                <path fill="#2b1610" d="M1 2h10v8h-10z" />
+                <path fill="#a9e0d5" d="M3 3h6v6h-6z" />
+                <path fill="#fffaf0" d="M3 3h2v2h-2z" />
+                <path fill="#2b1610" d="M9 9h3v3h-3z" />
+                <path fill="#2b1610" d="M11 11h4v4h-4z" />
+                <path fill="#8f5230" d="M12 12h2v2h-2z" />
+              </svg>
+              <dt>Search</dt>
+              <dd>Look in one call, or in every call.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M3 0h10v7h-10z" />
+                <path fill="#fffaf0" d="M4 1h8v6h-8z" />
+                <path fill="#c4472b" d="M5 3h5v1h-5z" />
+                <path fill="#c9b8a0" d="M5 5h6v1h-6z" />
+                <path fill="#2b1610" d="M1 7h14v8h-14z" />
+                <path fill="#58a89c" d="M2 8h12v6h-12z" />
+                <path fill="#fff3dc" d="M4 10h2v1h-2z" />
+                <path fill="#fff3dc" d="M7 10h2v1h-2z" />
+                <path fill="#fff3dc" d="M10 10h2v1h-2z" />
+                <path fill="#fff3dc" d="M4 12h8v1h-8z" />
+              </svg>
+              <dt>Ask AI</dt>
+              <dd>Minutes, a summary or a follow-up email with Claude. Or copy the call into any AI.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M1 1h9v11h-9z" />
+                <path fill="#c9b8a0" d="M2 2h7v9h-7z" />
+                <path fill="#2b1610" d="M6 4h9v11h-9z" />
+                <path fill="#fffaf0" d="M7 5h7v9h-7z" />
+                <path fill="#c4472b" d="M8 7h5v1h-5z" />
+                <path fill="#c9b8a0" d="M8 9h5v1h-5z" />
+                <path fill="#c9b8a0" d="M8 11h3v1h-3z" />
+              </svg>
+              <dt>Copy a bookmark</dt>
+              <dd>Ready for Claude, Jira or Slack.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M0 4h16v10h-16z" />
+                <path fill="#fffaf0" d="M1 5h14v8h-14z" />
+                <path fill="#c9b8a0" d="M1 5h2v2h-2z" />
+                <path fill="#c9b8a0" d="M13 5h2v2h-2z" />
+                <path fill="#c9b8a0" d="M3 7h2v1h-2z" />
+                <path fill="#c9b8a0" d="M11 7h2v1h-2z" />
+                <path fill="#c9b8a0" d="M5 8h6v1h-6z" />
+                <path fill="#c4472b" d="M10 10h3v2h-3z" />
+              </svg>
+              <dt>Send to Linear or Jira</dt>
+              <dd>You see what goes out before it’s sent.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M2 1h12v14h-12z" />
+                <path fill="#fffaf0" d="M3 2h10v12h-10z" />
+                <path fill="#a9e0d5" d="M4 4h8v6h-8z" />
+                <path fill="#c4472b" d="M5 5h6v1h-6z" />
+                <path fill="#c4472b" d="M5 8h6v1h-6z" />
+                <path fill="#c4472b" d="M5 5h1v4h-1z" />
+                <path fill="#c4472b" d="M10 5h1v4h-1z" />
+                <path fill="#c9b8a0" d="M4 12h6v1h-6z" />
+              </svg>
+              <dt>Draw later</dt>
+              <dd>Mark up a screenshot. The original stays as it was.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="d5 chapter" id="mac">
+        <div class="wide">
+          <div class="intro">
+            <div>
+              <h2>On your Mac</h2>
+              <p>You decide what stays and what goes.</p>
+            </div>
+            <div class="pics">
+              <img
+                class="frame noon big"
+                src="assets/app-search.png"
+                width="940"
+                height="660"
+                loading="lazy"
+                alt="Search in Yoin: the word invoice, found in two calls."
+              /><img
+                class="frame dusk big"
+                src="assets/app-search-dark.png"
+                width="940"
+                height="660"
+                loading="lazy"
+                alt="Search in Yoin: looking for what Priya said about Friday."
+              />
+            </div>
+          </div>
+          <dl>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M7 0h2v1h-2z" />
+                <path fill="#2b1610" d="M5 1h6v1h-6z" />
+                <path fill="#2b1610" d="M3 2h10v2h-10z" />
+                <path fill="#2b1610" d="M1 4h14v3h-14z" />
+                <path fill="#c4472b" d="M7 1h2v1h-2z" />
+                <path fill="#c4472b" d="M5 2h6v2h-6z" />
+                <path fill="#c4472b" d="M3 4h10v2h-10z" />
+                <path fill="#2b1610" d="M2 7h12v8h-12z" />
+                <path fill="#fff3dc" d="M3 7h10v7h-10z" />
+                <path fill="#8f5230" d="M6 9h4v6h-4z" />
+                <path fill="#ffd267" d="M8 11h1v1h-1z" />
+              </svg>
+              <dt>Calls stay here</dt>
+              <dd>Recordings are never uploaded.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M0 2h7v3h-7z" />
+                <path fill="#2b1610" d="M0 4h16v10h-16z" />
+                <path fill="#ee9a3f" d="M1 3h5v2h-5z" />
+                <path fill="#ee9a3f" d="M1 5h14v8h-14z" />
+                <path fill="#2b1610" d="M6 7h5v5h-5z" />
+                <path fill="#ffd267" d="M7 9h3v2h-3z" />
+                <path fill="#fffaf0" d="M7 8h1v1h-1z" />
+              </svg>
+              <dt>Protected folder</dt>
+              <dd>macOS asks you before another app can open your calls.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M2 1h12v14h-12z" />
+                <path fill="#fffaf0" d="M3 2h10v12h-10z" />
+                <path fill="#ffd267" d="M3 2h10v12h-10z" />
+                <path fill="#2b1610" d="M5 5h6v1h-6z" />
+                <path fill="#2b1610" d="M5 7h4v1h-4z" />
+                <path fill="#2b1610" d="M8 9h6v6h-6z" />
+                <path fill="#c4472b" d="M9 11h4v3h-4z" />
+                <path fill="#fff3dc" d="M10 9h2v1h-2z" />
+              </svg>
+              <dt>Private notes, kept apart</dt>
+              <dd>
+                Left out of what you send to Linear or Jira, unless you tick them. Claude sees them only on
+                calls you use with Ask AI.
+              </dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M2 1h12v14h-12z" />
+                <path fill="#fffaf0" d="M3 2h10v12h-10z" />
+                <path fill="#c9b8a0" d="M4 4h8v1h-8z" />
+                <path fill="#c9b8a0" d="M4 6h7v1h-7z" />
+                <path fill="#c9b8a0" d="M4 8h8v1h-8z" />
+                <path fill="#c9b8a0" d="M4 10h5v1h-5z" />
+                <path fill="#2b1610" d="M10 1h4v4h-4z" />
+                <path fill="#c9b8a0" d="M10 2h3v3h-3z" />
+              </svg>
+              <dt>Plain files</dt>
+              <dd>Every call is also saved as simple text you can open anywhere.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M2 3h12v2h-12z" />
+                <path fill="#2b1610" d="M6 1h4v2h-4z" />
+                <path fill="#2b1610" d="M3 5h10v10h-10z" />
+                <path fill="#4c78b0" d="M4 5h8v9h-8z" />
+                <path fill="#a9e0d5" d="M5 6h1v7h-1z" />
+                <path fill="#a9e0d5" d="M7 6h1v7h-1z" />
+                <path fill="#a9e0d5" d="M10 6h1v7h-1z" />
+              </svg>
+              <dt>Delete many at once</dt>
+              <dd>They go to the Trash, so you can change your mind.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M3 1h10v2h-10z" />
+                <path fill="#2b1610" d="M3 13h10v2h-10z" />
+                <path fill="#2b1610" d="M4 3h8v10h-8z" />
+                <path fill="#a9e0d5" d="M5 3h6v3h-6z" />
+                <path fill="#a9e0d5" d="M6 6h4v1h-4z" />
+                <path fill="#fffaf0" d="M7 7h2v2h-2z" />
+                <path fill="#a9e0d5" d="M6 9h4v1h-4z" />
+                <path fill="#ee9a3f" d="M5 10h6v3h-6z" />
+              </svg>
+              <dt>Delete old calls</dt>
+              <dd>Choose after how many days. Off until you turn it on.</dd>
+            </div>
+            <div>
+              <svg class="px" viewBox="0 0 16 16" aria-hidden="true">
+                <path fill="#2b1610" d="M3 1h10v14h-10z" />
+                <path fill="#2b1610" d="M1 3h14v10h-14z" />
+                <path fill="#2b1610" d="M2 2h12v12h-12z" />
+                <path fill="#ffd267" d="M3 3h5v10h-5z" />
+                <path fill="#ffd267" d="M2 5h6v6h-6z" />
+                <path fill="#7a5a44" d="M8 3h5v10h-5z" />
+                <path fill="#7a5a44" d="M8 5h6v6h-6z" />
+                <path fill="#fffaf0" d="M10 5h1v1h-1z" />
+                <path fill="#fffaf0" d="M11 9h1v1h-1z" />
+              </svg>
+              <dt>Light and dark</dt>
+              <dd>Or let it match your Mac.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <section class="end" id="get">
+      <h2>The call’s over. You’ve still got it.</h2>
+      <a class="button yellow download">Download for Mac</a>
+      <p>Free while friends are trying it. Needs macOS 26 and an Apple chip (M1 or newer).</p>
+      <canvas
+        data-scene="night"
+        role="img"
+        aria-label="Night. The telephone is asleep on the desk, the town’s lights are on, and the cat still has its headphones on."
+      ></canvas>
+    </section>
+    <footer>
+      <span>yoin <span lang="ja">余韻</span>, the sound that stays after a bell has stopped</span
+      ><a href="#main">Back to the top</a>
+    </footer>
+
+    <script src="scenes.js"></script>
+    <script src="site.js"></script>
+    <script src="try.js"></script>
+  </body>
+</html>

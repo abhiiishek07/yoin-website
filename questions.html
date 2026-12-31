@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Yoin questions</title>
+    <meta name="description" content="Which Macs, which call apps, what the AI sees, and what it costs." />
+    <meta name="theme-color" content="#fbe3c0" />
+    <meta property="og:title" content="They talk. Yoin remembers." />
+    <meta property="og:description" content="A small Mac app that records your calls and writes them down." />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap"
+    />
+    <script>
+      {
+        let t;
+        try {
+          t = localStorage.getItem('theme');
+        } catch {}
+        document.documentElement.dataset.theme =
+          t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      }
+    </script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the page</a>
+
+    <header>
+      <a class="name" href="index.html"><img src="assets/icon.svg" alt="" width="34" height="34" />yoin</a>
+      <nav aria-label="Main">
+        <a href="features.html">Features</a>
+        <a href="compare.html">Compare</a>
+        <a href="questions.html" aria-current="page">Questions</a>
+      </nav>
+      <div class="ends">
+        <button type="button" class="theme" id="theme" aria-label="Switch to night">
+          <svg class="moon" viewBox="0 0 12 12" aria-hidden="true">
+            <path d="M4 1h3v1h-1v1h-1v3h1v1h1v1h3v-1h1v2h-1v1h-1v1h-5v-1h-1v-1h-1v-5h1v-1h1z" /></svg
+          ><svg class="sun" viewBox="0 0 12 12" aria-hidden="true">
+            <path
+              d="M4 3h4v1h1v4h-1v1h-4v-1h-1v-4h1zM5 0h2v2h-2zM5 10h2v2h-2zM0 5h2v2h-2zM10 5h2v2h-2zM1 1h2v2h-2zM9 1h2v2h-2zM1 9h2v2h-2zM9 9h2v2h-2z"
+            />
+          </svg></button
+        ><a class="button small" href="#get">Get Yoin</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="pagehead">
+        <h1>Questions</h1>
+        <p class="lead">Short answers. No small print.</p>
+      </section>
+
+      <section class="d3">
+        <div class="wide qa">
+          <div>
+            <h2>Which Macs does it run on?</h2>
+            <p>
+              Macs with an Apple chip (M1 or newer) and macOS 26 or later. For calls in languages other than
+              English, 16 GB of memory is best.
+            </p>
+          </div>
+          <div>
+            <h2>Which call apps does it work with?</h2>
+            <p>
+              Google Meet, Zoom, Slack, WhatsApp and Microsoft Teams. Yoin records what your Mac plays and
+              what your mic hears, so no bot joins.
+            </p>
+          </div>
+          <div>
+            <h2>Will the others know I’m recording?</h2>
+            <p>
+              Not by themselves, so tell them. Yoin has a message ready to paste. In many places the law says
+              you must ask first.
+            </p>
+          </div>
+          <div>
+            <h2>What if I press too late?</h2>
+            <p>
+              While Yoin records the whole call, every bookmark also keeps the 30 seconds before you pressed.
+            </p>
+          </div>
+          <div>
+            <h2>How big is it?</h2>
+            <p>
+              The app is a 7 MB download, and English works straight away. Hindi, Spanish, French, German and
+              Portuguese share one 1.1 GB download. Gujarati and Bengali are separate, smaller ones.
+            </p>
+          </div>
+          <div>
+            <h2>Does it get every word right?</h2>
+            <p>
+              No. Names, numbers and noisy calls can go wrong. Click the sentence to hear what was really
+              said.
+            </p>
+          </div>
+          <div>
+            <h2>Where do my recordings go?</h2>
+            <p>
+              Nowhere. They stay in a protected folder on your Mac, and the words are written down there too.
+            </p>
+          </div>
+          <div>
+            <h2>What does the AI see?</h2>
+            <p>
+              Only the calls you use with Ask AI: the text, your bookmarks, notes and pictures. Never the
+              sound or the video. You can take a call back at any time, but not what Claude has already read.
+            </p>
+          </div>
+          <div>
+            <h2>Do I need Claude?</h2>
+            <p>No. Everything else works without it. You can also copy a call into another AI.</p>
+          </div>
+          <div>
+            <h2>Can it record the screen?</h2>
+            <p>Yes, if you turn it on. It films only the window you choose, never your whole screen.</p>
+          </div>
+          <div>
+            <h2>Does it know who’s speaking?</h2>
+            <p>
+              It tells you apart from everyone else. With one other person and your calendar connected, it
+              fills in their name. In group calls, click “Them” and type the names.
+            </p>
+          </div>
+          <div>
+            <h2>What does it cost?</h2>
+            <p>Nothing while friends are trying it. There’s no price yet.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section class="end" id="get">
+      <h2>The call’s over. You’ve still got it.</h2>
+      <a class="button yellow download">Download for Mac</a>
+      <p>Free while friends are trying it. Needs macOS 26 and an Apple chip (M1 or newer).</p>
+      <canvas
+        data-scene="night"
+        role="img"
+        aria-label="Night. The telephone is asleep on the desk, the town’s lights are on, and the cat still has its headphones on."
+      ></canvas>
+    </section>
+    <footer>
+      <span>yoin <span lang="ja">余韻</span>, the sound that stays after a bell has stopped</span
+      ><a href="#main">Back to the top</a>
+    </footer>
+
+    <script src="scenes.js"></script>
+    <script src="site.js"></script>
+  </body>
+</html>
