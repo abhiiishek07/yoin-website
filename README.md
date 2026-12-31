@@ -6,7 +6,7 @@ Yoin is a small Mac app that records your calls and writes them down. Recordings
 
 [![A telephone talks, the words fly to a board, and the call appears in Yoin](media/yoin.gif)](media/yoin.mp4?raw=true)
 
-[Download it with sound](media/yoin.mp4?raw=true) (28 seconds, 6 MB)
+[Download it with sound](media/yoin.mp4?raw=true) (41 seconds, 8 MB)
 
 ## How it's made
 
