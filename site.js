@@ -243,6 +243,12 @@ const DOWNLOAD = '';
   }
   paint(performance.now());
 
+  // On the real site the links lose their ".html". Opened from a folder, they need it.
+  if (location.hostname === 'useyoin.com') {
+    document.querySelectorAll('a[href$=".html"]').forEach((a) => {
+      a.setAttribute('href', '/' + a.getAttribute('href').replace(/(index)?\.html$/, ''));
+    });
+  }
   document.querySelectorAll('.download').forEach((a) => {
     if (DOWNLOAD) a.href = DOWNLOAD;
     else {

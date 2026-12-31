@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://useyoin.com/sitemap.xml

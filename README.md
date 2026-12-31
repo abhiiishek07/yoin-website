@@ -41,6 +41,10 @@ The facts about other apps came from their own websites on 30 December 2026. Che
 
 Put the address of the finished app in `DOWNLOAD` at the top of `site.js`. Until then the button says "Download opens soon".
 
+## The address
+
+The site lives at [useyoin.com](https://useyoin.com). `CNAME` tells GitHub Pages so. The address is also in the head of each page, `robots.txt` and `sitemap.xml`. `assets/share.png` is the picture people see when someone shares a link.
+
 ## Good to know
 
 The voices in the pretend call and the film are computer-made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0). Nobody real was recorded.
