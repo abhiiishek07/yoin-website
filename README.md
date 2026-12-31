@@ -1,6 +1,14 @@
-# Yoin website
+# Yoin
 
-The page for [Yoin](index.html), a small Mac app that records your calls and writes them down.
+**They talk. Yoin remembers.**
+
+Yoin is a small Mac app that records your calls and writes them down. Recordings stay on your Mac. This is its website.
+
+[![A telephone talks, the words fly to a board, and the call appears in Yoin](media/yoin.gif)](media/yoin.mp4)
+
+[Watch it with sound](media/yoin.mp4) (28 seconds)
+
+## How it's made
 
 Plain HTML, CSS and JavaScript. Nothing to install and nothing to build.
 
@@ -20,6 +28,7 @@ Then open http://localhost:8000.
 - `scenes.js`: the pixel pictures, all drawn in code
 - `site.js`: runs the pictures, the phone call, the cord down the page and the download button
 - `try.js`: the pretend call you can play and the page you can draw on
+- `media/`: the short film above
 - `assets/`: the icon and pictures of the app, with made-up names in them, and the voices of the pretend call
 
 The header and footer are repeated in each page, so change them in all four.
@@ -34,6 +43,6 @@ Put the address of the finished app in `DOWNLOAD` at the top of `site.js`. Until
 
 ## Good to know
 
-The voices in the pretend call are computer-made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0). Nobody real was recorded.
+The voices in the pretend call and the film are computer-made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0). Nobody real was recorded.
 
 There are no trackers and no cookies. Day or night follows the visitor's computer; if they press the sun or moon, that choice is remembered in their own browser only. The two typefaces, Young Serif and Figtree, load from Google Fonts. Both use the SIL Open Font License.
