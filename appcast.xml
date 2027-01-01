@@ -3,14 +3,15 @@
   <channel>
     <title>Yoin</title>
     <item>
-      <title>Yoin 0.2</title>
-      <pubDate>Fri, 01 Jan 2027 06:09:37 +0000</pubDate>
-      <sparkle:version>200</sparkle:version>
-      <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
+      <title>Yoin 0.3</title>
+      <pubDate>Fri, 01 Jan 2027 06:28:37 +0000</pubDate>
+      <sparkle:version>300</sparkle:version>
+      <sparkle:shortVersionString>0.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">• Yoin can now update itself. When there's a new version, you'll see it in the menu.
+      <description sparkle:format="plain-text">• New here? There's a short example call to look around in.
+• If you already have calls, find it under Permissions and help.
 </description>
-      <enclosure url="https://github.com/abhiiishek07/yoin-website/releases/download/v0.2/Yoin.dmg" type="application/octet-stream" sparkle:edSignature="MfIanNy8kjfiVjM5dqNWgSd9THtWa3/mo0UlsROgcHcjjylgnoEqVx34S/4jEBrFU8+taiqaLsU+BfWeDAg1AQ==" length="8982327" />
+      <enclosure url="https://github.com/abhiiishek07/yoin-website/releases/download/v0.3/Yoin.dmg" type="application/octet-stream" sparkle:edSignature="okT9aA8xX/RHjLZsw0N34vXyLc0fVd9+XTWnToh0zAjKELhe1ZZhQKYxnNreZ9givamJgwcAy8WIbV0elHnvCQ==" length="9153712" />
     </item>
   </channel>
 </rss>
