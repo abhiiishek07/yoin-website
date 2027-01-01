@@ -28,7 +28,7 @@ Then open http://localhost:8000.
 - `scenes.js`: the pixel pictures, all drawn in code
 - `site.js`: runs the pictures, the phone call, the cord down the page and the download button
 - `try.js`: the pretend call you can play and the page you can draw on
-- `media/`: the short film above
+- `media/`: the short film above, and `demo.mp4`, the film on the Features page
 - `assets/`: the icon and pictures of the app, with made-up names in them, and the voices of the pretend call
 
 The header and footer are repeated in each page, so change them in all four.

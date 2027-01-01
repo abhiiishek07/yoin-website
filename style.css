@@ -768,6 +768,14 @@ footer {
 .pagehead .lead {
   margin-bottom: 0;
 }
+.film {
+  display: block;
+  width: 100%;
+  max-width: 940px;
+  height: auto;
+  margin: 44px auto 0;
+  background: var(--black);
+}
 .intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
@@ -934,20 +942,6 @@ dd {
 .copy button:hover {
   background: var(--copyD);
 }
-.pick dl {
-  margin: 40px 0 0;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 38px 72px;
-}
-.pick dt {
-  font: 400 27px/1.2 var(--serif);
-  color: var(--red);
-}
-.pick dd {
-  font-size: 19px;
-  margin-top: 8px;
-}
 .qa {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1043,7 +1037,6 @@ dd {
     padding: 4px 18px 8px;
   }
   .chapter dl,
-  .pick dl,
   .qa {
     grid-template-columns: minmax(0, 1fr);
   }
