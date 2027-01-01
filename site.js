@@ -1,7 +1,7 @@
 // Every page uses this file: the moving pictures, the phone call, the cord, day and night, and the download button.
 
-// Put the address of the finished, Apple-checked download here. Until then the button says it isn't open yet.
-const DOWNLOAD = '';
+// The newest Apple-checked version, always at this address. Leave it empty and the button says it isn't open yet.
+const DOWNLOAD = 'https://github.com/abhiiishek07/yoin-website/releases/latest/download/Yoin.dmg';
 
 {
   const $ = (id) => document.getElementById(id),

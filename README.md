@@ -37,9 +37,9 @@ The header and footer are repeated in each page, so change them in all four.
 
 The facts about other apps came from their own websites on 30 December 2026. Check them again before changing the date on the page.
 
-## Turn on the download
+## The download
 
-Put the address of the finished app in `DOWNLOAD` at the top of `site.js`. Until then the button says "Download opens soon".
+`DOWNLOAD` at the top of `site.js` always gives the newest release of this repository. For a new version, make a release with a file called `Yoin.dmg`; the site needs no change. Empty it and the button says "Download opens soon".
 
 ## The address
 
