@@ -3,15 +3,17 @@
   <channel>
     <title>Yoin</title>
     <item>
-      <title>Yoin 0.3</title>
-      <pubDate>Fri, 01 Jan 2027 06:28:37 +0000</pubDate>
-      <sparkle:version>300</sparkle:version>
-      <sparkle:shortVersionString>0.3</sparkle:shortVersionString>
+      <title>Yoin 0.4</title>
+      <pubDate>Fri, 01 Jan 2027 16:10:40 +0000</pubDate>
+      <sparkle:version>400</sparkle:version>
+      <sparkle:shortVersionString>0.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">• New here? There's a short example call to look around in.
-• If you already have calls, find it under Permissions and help.
+      <description sparkle:format="plain-text">• Group calls: Yoin tells the voices apart, and you name each person once
+• Play and Replay show where you are in the call
+• Send feedback, from the ... menu or Settings
+• Linear and Jira are out of the way unless you turn them on in Settings
 </description>
-      <enclosure url="https://github.com/abhiiishek07/yoin-website/releases/download/v0.3/Yoin.dmg" type="application/octet-stream" sparkle:edSignature="okT9aA8xX/RHjLZsw0N34vXyLc0fVd9+XTWnToh0zAjKELhe1ZZhQKYxnNreZ9givamJgwcAy8WIbV0elHnvCQ==" length="9153712" />
+      <enclosure url="https://github.com/abhiiishek07/yoin-website/releases/download/v0.4/Yoin.dmg" type="application/octet-stream" sparkle:edSignature="8JWm0uTbadWDhi1fHYhlAnbqPxYyWtoJ6idz1RJFOeMmxnA+C0MWybviPtF9M4VBJz8ZyMpYriCCVnj5ih+dAQ==" length="29441543" />
     </item>
   </channel>
 </rss>
