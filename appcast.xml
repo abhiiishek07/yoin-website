@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Yoin</title>
+    <item>
+      <title>Yoin 0.2</title>
+      <pubDate>Fri, 01 Jan 2027 06:09:37 +0000</pubDate>
+      <sparkle:version>200</sparkle:version>
+      <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">• Yoin can now update itself. When there's a new version, you'll see it in the menu.
+</description>
+      <enclosure url="https://github.com/abhiiishek07/yoin-website/releases/download/v0.2/Yoin.dmg" type="application/octet-stream" sparkle:edSignature="MfIanNy8kjfiVjM5dqNWgSd9THtWa3/mo0UlsROgcHcjjylgnoEqVx34S/4jEBrFU8+taiqaLsU+BfWeDAg1AQ==" length="8982327" />
+    </item>
+  </channel>
+</rss>
