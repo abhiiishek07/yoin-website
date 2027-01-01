@@ -39,7 +39,7 @@ The facts about other apps came from their own websites on 30 December 2026. Che
 
 ## The download
 
-`DOWNLOAD` at the top of `site.js` always gives the newest release of this repository. For a new version, make a release with a file called `Yoin.dmg`; the site needs no change. Empty it and the button says "Download opens soon".
+`DOWNLOAD` at the top of `site.js` always gives the newest release of this repository. For a new version, make a release with a file called `Yoin.dmg`; the site needs no change. `appcast.xml` is the list installed copies check for updates; the app's own script writes it. Empty it and the button says "Download opens soon".
 
 ## The address
 
