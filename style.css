@@ -861,6 +861,25 @@ footer {
   margin: 44px auto 0;
   background: var(--black);
 }
+.watch {
+  text-align: center;
+  padding: clamp(64px, 7vw, 96px) 0 clamp(72px, 7vw, 96px);
+}
+/* In front of the telephone line, which would cover the play button on a small screen. */
+.watch > * {
+  position: relative;
+  z-index: 2;
+}
+.watch .film {
+  width: calc(100% - 40px);
+  margin-top: 32px;
+}
+.watch .tiny {
+  padding: 0 36px;
+}
+.see {
+  margin-top: 14px;
+}
 .intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
