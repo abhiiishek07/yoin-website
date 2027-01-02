@@ -3,17 +3,16 @@
   <channel>
     <title>Yoin</title>
     <item>
-      <title>Yoin 0.4</title>
-      <pubDate>Fri, 01 Jan 2027 16:10:40 +0000</pubDate>
-      <sparkle:version>400</sparkle:version>
-      <sparkle:shortVersionString>0.4</sparkle:shortVersionString>
+      <title>Yoin 0.5</title>
+      <pubDate>Sat, 02 Jan 2027 07:24:15 +0000</pubDate>
+      <sparkle:version>500</sparkle:version>
+      <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">• Group calls: Yoin tells the voices apart, and you name each person once
-• Play and Replay show where you are in the call
-• Send feedback, from the ... menu or Settings
-• Linear and Jira are out of the way unless you turn them on in Settings
+      <description sparkle:format="plain-text">• New versions are easy to see: Update shows in the menu bar and in the Calls window
+• Yoin looks for a new version each time you open it, and every few hours
+• Coming from 0.3? Yoin also tells voices apart in group calls now, and you can send feedback from the ... menu
 </description>
-      <enclosure url="https://github.com/abhiiishek07/yoin-website/releases/download/v0.4/Yoin.dmg" type="application/octet-stream" sparkle:edSignature="8JWm0uTbadWDhi1fHYhlAnbqPxYyWtoJ6idz1RJFOeMmxnA+C0MWybviPtF9M4VBJz8ZyMpYriCCVnj5ih+dAQ==" length="29441543" />
+      <enclosure url="https://github.com/abhiiishek07/yoin-website/releases/download/v0.5/Yoin.dmg" type="application/octet-stream" sparkle:edSignature="0+mFdz/bH8m1NIdzAMSFpFC8lRSH44P8cNF/cO0JwCIClKNjaem+muxAExdWUUldrGeZL3UbdlihmvU5vKmLAQ==" length="29443314" />
     </item>
   </channel>
 </rss>
