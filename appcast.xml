@@ -3,16 +3,16 @@
   <channel>
     <title>Yoin</title>
     <item>
-      <title>Yoin 0.6</title>
-      <pubDate>Sat, 02 Jan 2027 07:50:35 +0000</pubDate>
-      <sparkle:version>600</sparkle:version>
-      <sparkle:shortVersionString>0.6</sparkle:shortVersionString>
+      <title>Yoin 0.7</title>
+      <pubDate>Sat, 02 Jan 2027 12:42:14 +0000</pubDate>
+      <sparkle:version>700</sparkle:version>
+      <sparkle:shortVersionString>0.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">• Your private notes stay out of sight when you share your screen
-• Not now means not now: Yoin asks about recording once per call, and you can always start from the menu bar
-• Messages on the pill go away after a few seconds
+      <description sparkle:format="plain-text">• Try everything for 7 days, then add a key
+• Keys are free forever for the first 100 people
+• Get yours in Settings, under Your key
 </description>
-      <enclosure url="https://github.com/abhiiishek07/yoin-website/releases/download/v0.6/Yoin.dmg" type="application/octet-stream" sparkle:edSignature="moyWVS5HjzzeiVzoxLdfmLTWDHCc0siOGNUkdiDCUTp6gNyGSi6ZMpsvUjcpajvP/vtaQaaJbXMyZyg1s+PxAw==" length="29440957" />
+      <enclosure url="https://github.com/abhiiishek07/yoin-website/releases/download/v0.7/Yoin.dmg" type="application/octet-stream" sparkle:edSignature="hWXRuI0Ncu5pnvlH3qWCdvldr9MDVa508MAz74OgM5hADVy/9Px9MyqFAaQWo3taBkVYqcAh09puIWUzwXrXAQ==" length="29553789" />
     </item>
   </channel>
 </rss>
