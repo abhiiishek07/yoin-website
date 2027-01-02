@@ -249,6 +249,19 @@ const DOWNLOAD = 'https://github.com/abhiiishek07/yoin-website/releases/latest/d
       a.setAttribute('href', '/' + a.getAttribute('href').replace(/(index)?\.html(?=#|$)/, ''));
     });
   }
+  // How many free keys are left, counted by Polar. Without an answer the page stays as it is written.
+  if (document.querySelector('[data-gone]'))
+    fetch('https://keys.useyoin.com/')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((k) => {
+        if (!Number.isInteger(k?.left)) return;
+        document.querySelectorAll('[data-left]').forEach((p) => {
+          p.textContent = k.left === 1 ? 'Last free key' : `${k.left} free keys left`;
+          p.hidden = k.left < 1;
+        });
+        if (k.left < 1) document.querySelectorAll('[data-gone]').forEach((p) => (p.textContent = p.dataset.gone));
+      })
+      .catch(() => {});
   document.querySelectorAll('.download').forEach((a) => {
     if (DOWNLOAD) a.href = DOWNLOAD;
     else {

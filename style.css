@@ -341,7 +341,23 @@ nav [aria-current] {
   margin-top: 16px;
   font-weight: 700;
 }
-.offer + .under {
+.left {
+  width: fit-content;
+  margin: 10px auto 0;
+  padding: 3px 12px 4px;
+  background: #ffd267;
+  color: #2b1610;
+  font-size: 16px;
+  font-weight: 700;
+}
+.left[hidden] {
+  display: none;
+}
+.cost .left {
+  margin: 12px 0 0;
+}
+.offer + .under,
+.left + .under {
   margin-top: 6px;
 }
 .stage {
