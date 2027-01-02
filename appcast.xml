@@ -3,16 +3,16 @@
   <channel>
     <title>Yoin</title>
     <item>
-      <title>Yoin 0.7</title>
-      <pubDate>Sat, 02 Jan 2027 12:42:14 +0000</pubDate>
-      <sparkle:version>700</sparkle:version>
-      <sparkle:shortVersionString>0.7</sparkle:shortVersionString>
+      <title>Yoin 0.8</title>
+      <pubDate>Sat, 02 Jan 2027 14:37:01 +0000</pubDate>
+      <sparkle:version>800</sparkle:version>
+      <sparkle:shortVersionString>0.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">• Try everything for 7 days, then add a key
-• Keys are free forever for the first 100 people
-• Get yours in Settings, under Your key
+      <description sparkle:format="plain-text">• A short guide for your first start
+• Recording works without the Accessibility permission, and its steps are updated for macOS 27
+• Yoin's window opens in front
 </description>
-      <enclosure url="https://github.com/abhiiishek07/yoin-website/releases/download/v0.7/Yoin.dmg" type="application/octet-stream" sparkle:edSignature="hWXRuI0Ncu5pnvlH3qWCdvldr9MDVa508MAz74OgM5hADVy/9Px9MyqFAaQWo3taBkVYqcAh09puIWUzwXrXAQ==" length="29553789" />
+      <enclosure url="https://github.com/abhiiishek07/yoin-website/releases/download/v0.8/Yoin.dmg" type="application/octet-stream" sparkle:edSignature="wh7F2cQr79ZW3o93+y0fc34FuFl8uEL68VviyGH12na9erajAQS/IPjGbrD5bqjEpYK/NtgOBzYO2H84lijfBw==" length="28659012" />
     </item>
   </channel>
 </rss>
