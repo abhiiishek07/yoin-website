@@ -523,6 +523,53 @@ nav [aria-current] {
   padding: 5px 15px;
   font-weight: 600;
 }
+.more {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 9px;
+}
+.more li {
+  position: relative;
+  padding-left: 30px;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.4;
+}
+.more li::before {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 4px;
+  width: 7px;
+  height: 13px;
+  border: solid var(--tick);
+  border-width: 0 4px 4px 0;
+  transform: rotate(42deg);
+}
+.even {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+.cost {
+  padding: 32px 36px 38px;
+}
+.cost p {
+  margin: 0;
+}
+.cost .now {
+  font: 400 30px/1.25 var(--serif);
+}
+.cost .now b {
+  font-weight: 400;
+  color: var(--red);
+}
+.cost .then {
+  margin-top: 8px;
+}
+.cost .button {
+  margin-top: 30px;
+}
 .paper {
   padding: 22px 26px;
 }
@@ -652,7 +699,7 @@ mark {
   line-height: 1.35;
 }
 .vs thead td {
-  width: 31%;
+  width: 25%;
 }
 .vs thead th {
   font: 400 23px/1.2 var(--serif);
@@ -1109,6 +1156,9 @@ dd {
   }
 }
 @media (max-width: 440px) {
+  nav a[href$='#price'] {
+    display: none;
+  }
   h1 {
     font-size: min(42px, 10.6vw);
   }

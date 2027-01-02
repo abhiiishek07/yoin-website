@@ -245,8 +245,8 @@ const DOWNLOAD = 'https://github.com/abhiiishek07/yoin-website/releases/latest/d
 
   // On the real site the links lose their ".html". Opened from a folder, they need it.
   if (location.hostname === 'useyoin.com') {
-    document.querySelectorAll('a[href$=".html"]').forEach((a) => {
-      a.setAttribute('href', '/' + a.getAttribute('href').replace(/(index)?\.html$/, ''));
+    document.querySelectorAll('a[href$=".html"], a[href*=".html#"]').forEach((a) => {
+      a.setAttribute('href', '/' + a.getAttribute('href').replace(/(index)?\.html(?=#|$)/, ''));
     });
   }
   document.querySelectorAll('.download').forEach((a) => {
