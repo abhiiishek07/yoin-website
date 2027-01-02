@@ -356,6 +356,11 @@ nav [aria-current] {
 .cost .left {
   margin: 12px 0 0;
 }
+.end .left {
+  margin: 10px auto 12px;
+  padding: 3px 12px 4px;
+  font-size: 16px;
+}
 .offer + .under,
 .left + .under {
   margin-top: 6px;
