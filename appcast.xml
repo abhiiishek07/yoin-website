@@ -3,16 +3,16 @@
   <channel>
     <title>Yoin</title>
     <item>
-      <title>Yoin 0.5</title>
-      <pubDate>Sat, 02 Jan 2027 07:24:15 +0000</pubDate>
-      <sparkle:version>500</sparkle:version>
-      <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+      <title>Yoin 0.6</title>
+      <pubDate>Sat, 02 Jan 2027 07:50:35 +0000</pubDate>
+      <sparkle:version>600</sparkle:version>
+      <sparkle:shortVersionString>0.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">• New versions are easy to see: Update shows in the menu bar and in the Calls window
-• Yoin looks for a new version each time you open it, and every few hours
-• Coming from 0.3? Yoin also tells voices apart in group calls now, and you can send feedback from the ... menu
+      <description sparkle:format="plain-text">• Your private notes stay out of sight when you share your screen
+• Not now means not now: Yoin asks about recording once per call, and you can always start from the menu bar
+• Messages on the pill go away after a few seconds
 </description>
-      <enclosure url="https://github.com/abhiiishek07/yoin-website/releases/download/v0.5/Yoin.dmg" type="application/octet-stream" sparkle:edSignature="0+mFdz/bH8m1NIdzAMSFpFC8lRSH44P8cNF/cO0JwCIClKNjaem+muxAExdWUUldrGeZL3UbdlihmvU5vKmLAQ==" length="29443314" />
+      <enclosure url="https://github.com/abhiiishek07/yoin-website/releases/download/v0.6/Yoin.dmg" type="application/octet-stream" sparkle:edSignature="moyWVS5HjzzeiVzoxLdfmLTWDHCc0siOGNUkdiDCUTp6gNyGSi6ZMpsvUjcpajvP/vtaQaaJbXMyZyg1s+PxAw==" length="29440957" />
     </item>
   </channel>
 </rss>
